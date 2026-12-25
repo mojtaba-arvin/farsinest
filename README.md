@@ -1,4 +1,30 @@
-# GitHub Repository Bootstrap
+# FarsiNest
+
+Persian-language learning for children through age-appropriate content, guided activities, and caregiver-visible progress, with adaptive practice shaped around each learner.
+
+FarsiNest is a provisional working identity; Persian-language suitability, app-store, and trademark checks remain open.
+
+## Product overview
+
+The concept supports guided Persian-language learning with practice shaped around demonstrated progress. The primary learning focus—literacy, spoken language, or broader curriculum support—remains open for discovery. Child privacy, age-appropriate content, and caregiver support are central requirements.
+
+## Product documentation
+
+- [Product Overview](docs/product-overview.md)
+- [Product Scope](docs/product-scope.md)
+- [Competitive Landscape](docs/competitive-landscape.md)
+- [Naming and Brand](docs/naming-and-brand.md)
+- [Discovery and Validation](docs/discovery-and-validation.md)
+- [Documentation Index](docs/README.md)
+
+## Current product status
+
+Learning outcomes, customer validation, child-safety certification, and production readiness have not been established. Architecture, curriculum, algorithms, integrations, storage, deployment, and release decisions remain open.
+
+## Repository engineering baseline
+
+The sections below preserve the existing repository-template, adoption, and agent-governance guidance used by this repository.
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
