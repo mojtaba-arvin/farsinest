@@ -6,7 +6,7 @@ FarsiNest is a provisional working identity; Persian-language suitability, app-s
 
 ## Product overview
 
-The concept supports guided Persian-language learning with practice shaped around demonstrated progress. The primary learning focus—literacy, spoken language, or broader curriculum support—remains open for discovery. Child privacy, age-appropriate content, and caregiver support are central requirements.
+The concept supports guided Persian-language learning with practice shaped around demonstrated progress. The primary learning focus—literacy, spoken language, or broader curriculum support—remains open for discovery. Child privacy, age-appropriate content, and caregiver support are central requirements. Content and examples require review by caregivers and Persian language educators before release.
 
 ## Product documentation
 
